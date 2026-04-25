@@ -1,0 +1,38 @@
+.img_1 {
+    height: 200px;
+    width: 300px;
+    /* border: blue dotted 1px; */
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: space-around;
+
+}
+
+body {
+    margin: 20px;
+    /* text-align: center; */
+}
+
+.card {
+    /* border: blue dotted 1px; */
+    padding: 20px;
+    display: flex;
+    width: 500px;
+    margin: 0 auto;
+    justify-content: space-around;
+    /* background */
+    background: #ddebf8;
+    color: #2b2839;
+    border-bottom: 6px solid #d8cefe;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.tx {
+    /* border: 1px dotted black; */
+    padding: 20px;
+    text-align: center;
+}
